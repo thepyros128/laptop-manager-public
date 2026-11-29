@@ -1,0 +1,51 @@
+# תלויות (מותקנות עם npm ci)
+node_modules/
+
+# נתונים מקומיים ומסד נתונים — לעולם לא לגרסאות
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# הגדרות וסודות
+.env
+.env.*
+!.env.example
+config.json
+config.prev.json
+config.json.tmp-*
+setup.request
+server-info.json
+
+# תעודות ומפתחות
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+auto-cert.*
+
+# תוצרי בנייה (קובץ ההתקנה נבנה עם installer/build-installer.sh)
+build/
+*.exe
+installer/whatsnew/*.u16.txt
+vendor/
+vendor-dl/
+
+# יומנים וקבצים זמניים
+logs/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# עורכים
+.vscode/
+.idea/
+*.swp
+
+# הגדרות מקומיות של Claude (הסוכנים ב-.claude/agents כן נשמרים)
+.claude/settings.local.json
